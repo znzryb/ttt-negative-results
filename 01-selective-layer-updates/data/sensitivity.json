@@ -1,0 +1,31 @@
+{
+  "devices": [
+    "NVIDIA L4",
+    "NVIDIA A100-SXM4-40GB"
+  ],
+  "seed": 731291,
+  "books": 40,
+  "windows": 160,
+  "labels": 960,
+  "helpful": [
+    474,
+    491
+  ],
+  "same_sign": 453,
+  "both_helpful": 229,
+  "mean_absolute_gap_millinats": 6.854982166037926,
+  "same_best": 29,
+  "same_sign_by_step": [
+    109,
+    111,
+    125,
+    108
+  ],
+  "same_best_by_step": [
+    8,
+    7,
+    5,
+    9
+  ],
+  "pooled_pearson": -0.11605304337958489
+}
