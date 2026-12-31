@@ -1,6 +1,6 @@
 # Study 01 · Protocol and data
 
-[Results](README.md) · [中文摘要](README.zh-CN.md) · [Checksums](data/SHA256SUMS)
+[Results](README.md) · [Checksums](data/SHA256SUMS)
 
 ## What was measured
 

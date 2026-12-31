@@ -2,7 +2,7 @@
 
 *A Negative Result on Layer Selection for Test-Time Training*
 
-[中文摘要](README.zh-CN.md) · [Methods and array definitions](METHODS.md) · [Book-level estimates](data/summary.json)
+[Methods and array definitions](METHODS.md) · [Book-level estimates](data/summary.json)
 
 If only one of six candidate updates can be kept, can the model tell which one will help on the next 64 predictions? We trained a selector on features of the current text, activations and proposed weight changes. **On 96 held-out books, it showed no clear improvement over skipping updates or choosing a layer uniformly at random.**
 

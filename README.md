@@ -4,7 +4,7 @@ A collection of reproducible negative results in test-time training.
 
 **[01 · Better Than Random?](01-selective-layer-updates/README.md)**
 
-*A Negative Result on Layer Selection for Test-Time Training* · [中文摘要](01-selective-layer-updates/README.zh-CN.md)
+*A Negative Result on Layer Selection for Test-Time Training*
 
 If a model can update just one layer at a time, can it use signals from the text it has already read to pick a better layer than a random draw?
 
